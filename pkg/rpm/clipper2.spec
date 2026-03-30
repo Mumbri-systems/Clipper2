@@ -49,10 +49,8 @@ pushd CPP
 %files
 %doc README.md
 %license LICENSE
-%{_libdir}/libClipper2.so.%{version}
-%{_libdir}/libClipper2.so.%(echo %{version} | cut -d. -f1)
-%{_libdir}/libClipper2Z.so.%{version}
-%{_libdir}/libClipper2Z.so.%(echo %{version} | cut -d. -f1)
+%{_libdir}/libClipper2.so.2{,.*}
+%{_libdir}/libClipper2Z.so.2{,.*}
 
 %files devel
 %doc README.md
