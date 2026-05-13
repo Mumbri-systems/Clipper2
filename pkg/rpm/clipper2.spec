@@ -21,7 +21,7 @@ better.
 
 %package devel
 Summary: Development files for %{name}
-Requires: %{name} = %{version}-%{release}
+Requires: %{name}%{_isa} = %{version}-%{release}
 
 %description devel
 Headers and static library for clipper2.
