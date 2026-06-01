@@ -4,7 +4,7 @@ Release:  %autorelease
 Summary:  Polygon Clipping, Offsetting & Triangulation in C++, C# and Delphi
 License:  BSL-1.0
 URL:      https://www.angusj.com/clipper2/Docs/Overview.htm
-Source:   https://github.com/Mumbri-systems/Clipper2/archive/refs/tags/Clipper2_%{version}.zip
+Source:   https://github.com/AngusJohnson/Clipper2/archive/refs/tags/Clipper2_%{version}.tar.gz
 
 BuildRequires: cmake
 BuildRequires: gcc-c++
